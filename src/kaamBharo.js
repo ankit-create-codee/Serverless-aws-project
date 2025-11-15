@@ -21,10 +21,14 @@ const kaamBharo = async (event) => {
   }).promise();
 
   return {
-    statusCode: 200,
-    body: JSON.stringify(newKaam),
-    };
+  statusCode: 200,
+  body: JSON.stringify({
+    message: "Kaam successfully add ho gaya!",
+    data: newKaam
+  })
 };
+};
+
 
 module.exports = {
     handler: kaamBharo,
